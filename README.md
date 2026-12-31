@@ -1,6 +1,6 @@
 <h2>Hi, I'm Shenshining 👋</h2>
 
-<p><a href="#中文">中文</a> · <a href="#english">English</a></p>
+<p><a href="#中文">中文</a> · <a href="#english">English</a> · <a href="https://xiaoshen.one">xiaoshen.one</a></p>
 
 <a id="中文"></a>
 
