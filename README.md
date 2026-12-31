@@ -4,38 +4,38 @@
 
 <a id="中文"></a>
 
-我在杭州一家电商公司做全栈开发，用 TypeScript 给公司搭内部的 AI 业务平台。本科学的是信息管理与信息技术，现在正努力成为一名合格又优秀的全栈开发者。我喜欢把复杂的系统做得尽可能简单，也一直在摸索怎样让 AI 编码代理真正像团队成员一样协作。
+我在杭州做 AI 应用开发。本科读的是信息管理与信息系统，先后做过金蝶 ERP 实施和二次开发，现在独立负责一家电商公司的内部 AI 工作台。
+
+做 ERP 时，我经常需要弄清楚一张单据由谁发起、谁来确认、出错后谁能改。现在把 AI 接进业务流程，我依然会先问这几个问题。
 
 ### 正在做
 
-- **AI 生图平台**：批量生图、素材管理、图片处理和下载，已在公司日常生产中使用。
-- **业务中台**：把设计需求、交付、绩效、客服数据分析和可视化工作流放进一个系统。前端用 React 19，后端是 Effect v4 的模块化单体。
-- **Agent 工作流**：业务问答、AI 提出流程修改再由人确认，以及带审批、试运行和失败重试的批量自动化。
+- **SoWhy** · 基于 T3 Code 的会话与 Agent 编排能力，从零搭建企业业务模块，覆盖设计需求、交付验收和客服数据分析。
+- **AI 生图平台** · 为设计团队提供批量生图、素材管理和图片处理，已用于日常生产。
+- **[ning-stack](https://github.com/ShenShiNing/ning-stack)** · 把日常使用编程 Agent 时反复遇到的交付、审查和任务交接问题整理成可复用的工程规则。配套的 [ning-learn](https://github.com/ShenShiNing/ning-stack/tree/main/skills/ning-learn) 用真实代码练习故障推演和独立判断。
 
-### 我怎么写代码
+### 我怎么用 AI 开发
 
-- **原型先行**：界面先有可点的原型和设计规范，再照着 1:1 实现。
-- **多代理协作**：由我拆任务、定优先级，再交给几个 AI 代理并行实现。实现和评审用不同的模型交叉进行，CI 跑在自建的 runner 上。
-- **先证明再合并**：每个改动都要有测试、真实运行的证据，以及修完评审问题后的绿灯。
+我用 T3 Code、Codex 和 Antigravity 工作。做界面时，先用可交互原型确认业务流程。涉及多模块改动时，我负责划分任务、明确约束和验收条件，让 Agent 并行实现，再结合独立审查、自动化测试和真实环境验证判断能否交付。
 
 ---
 
 <a id="english"></a>
 
-I'm a full-stack developer at an e-commerce company in Hangzhou, building internal AI platforms in TypeScript. I studied Information Management and Information Technology, and I'm working my way toward being a solid, well-rounded full-stack engineer. I like keeping complex systems as simple as possible, and I keep exploring how AI coding agents can work like real teammates.
+I'm an AI application engineer based in Hangzhou. I studied Information Management and Information Systems and started out implementing and customizing Kingdee ERP. Today I'm the sole developer of an internal AI workspace at an e-commerce company.
+
+In ERP projects, I often had to figure out who could submit a request, who had to approve it, and who could correct a mistake. I ask the same questions when bringing AI into a workflow.
 
 ### What I'm building
 
-- **AI image generation platform**: batch generation, asset management, image processing and downloads, in daily production use at my company.
-- **Business operations platform**: design requests, delivery, performance, customer-service analytics and visual workflows in one system. React 19 on the front end and an Effect v4 modular monolith on the back end.
-- **Agent workflows**: business Q&A, AI-proposed workflow changes that a person approves, and batch automation with approvals, dry runs and retries for failed items.
+- **SoWhy** · I built the business modules for design requests, delivery reviews, and customer service analytics on top of T3 Code's conversation and agent orchestration features.
+- **AI image studio** · A tool our design team uses in daily production to generate images in batches, organize assets, and process images.
+- **[ning-stack](https://github.com/ShenShiNing/ning-stack)** · Reusable guidance for delivery, code review, and handoffs, drawn from my work with coding agents. [ning-learn](https://github.com/ShenShiNing/ning-stack/tree/main/skills/ning-learn) uses real code to practice diagnosing failures and evaluating design decisions independently.
 
-### How I work
+### How I work with AI
 
-- **Prototype first**: every screen starts as a clickable prototype and a design spec, then gets built to match it 1:1.
-- **Multi-agent development**: I break the work down and set priorities. Several AI agents implement in parallel, and a different model reviews each change. CI runs on self-hosted runners.
-- **Prove it, then merge**: every change needs tests, evidence from a real run, and a green build after the review findings are fixed.
+I use T3 Code, Codex, and Antigravity. For UI work, I start with a clickable prototype to check the workflow. For changes across modules, I define the boundaries and acceptance criteria, split independent tasks across agents, and check the results through independent review, automated tests, and hands-on validation.
 
 ---
 
-`TypeScript` `Effect` `React 19` `TanStack` `Tailwind CSS` `shadcn/ui` `Node.js` `MySQL` `Drizzle` `Python` `MCP` `Claude Code` `Codex`
+`TypeScript` `Effect` `React 19` `TanStack` `Node.js` `MySQL` `Drizzle` `Python` `MCP`
